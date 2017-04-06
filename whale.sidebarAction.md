@@ -27,7 +27,7 @@ We distinguish a sidebar extension from ordinary extension by existence of the `
 
 ![image.png](https://media.oss.navercorp.com/user/18/files/fec442d6-080f-11e7-9a1c-f0d550f01d6e)
 
-* `use_navigation_bar` is the flag whether the navigation bar is turned on or off, default is true. When you are not using the navigation bar, you must be aware of that your extension page may be navigated to other websites from drag events. To avoid this matter, please refer to [How to avoid my extension from changing urls.](https://oss.navercorp.com/whale/developers/wiki/How-to-avoid-my-extension-from-changing-urls)
+* `use_navigation_bar` is the flag whether the navigation bar is turned on or off, default is true. When you are not using the navigation bar, you must be aware of that your extension page may be navigated to other websites from drag events. To avoid this matter, please refer to [How to avoid my extension from changing urls.](https://github.com/naver/whale-developers/wiki/How-to-avoid-my-extension-from-changing-urls)
 
 ![image.png](https://media.oss.navercorp.com/user/18/files/253a55b2-0fc8-11e7-9b7d-4afddeff04f8)
 
