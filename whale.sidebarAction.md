@@ -20,16 +20,16 @@ We distinguish a sidebar extension from ordinary extension by existence of the `
 
 * `default_icon` is the icon to launch the sidebar extension. 
 
-![NCapture001.PNG](https://media.oss.navercorp.com/user/18/files/34650d96-080e-11e7-815c-854ab8a52ad9)
+![854ab8a52ad9.PNG](https://github.com/naver/whale-developers/blob/master/docs/34650d96-080e-11e7-815c-854ab8a52ad9.png)
 
 * `default_page` is the local resource path to the initial page of the extension.
 * `default_title` is the string shown as the tool tip.
 
-![image.png](https://media.oss.navercorp.com/user/18/files/fec442d6-080f-11e7-9a1c-f0d550f01d6e)
+![f0d550f01d6e.png](https://github.com/naver/whale-developers/blob/master/docs/fec442d6-080f-11e7-9a1c-f0d550f01d6e.png)
 
 * `use_navigation_bar` is the flag whether the navigation bar is turned on or off, default is true. When you are not using the navigation bar, you must be aware of that your extension page may be navigated to other websites from drag events. To avoid this matter, please refer to [How to avoid my extension from changing urls.](https://github.com/naver/whale-developers/wiki/How-to-avoid-my-extension-from-changing-urls)
 
-![image.png](https://media.oss.navercorp.com/user/18/files/253a55b2-0fc8-11e7-9b7d-4afddeff04f8)
+![4afddeff04f8.png](https://github.com/naver/whale-developers/blob/master/docs/253a55b2-0fc8-11e7-9b7d-4afddeff04f8.png)
 
 * `mobile_user_agent` is weather the extension panel provides mobile or desktop user agent, default is true
 if set true the UA will be 
