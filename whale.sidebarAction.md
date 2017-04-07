@@ -12,7 +12,7 @@ We distinguish a sidebar extension from ordinary extension by existence of the `
     "default_page": "popup.html",          // required
     "default_title": "Sidebar Extension",   // optional; shown in tooltip
     "use_navigation_bar": true,      // optional; true is default
-    "mobile_user_agent": true        // optional; true is default
+    "mobile_user_agent": true        // [NOT IMPLEMENTED YET] optional; true is default
   }
   ... 
 }
