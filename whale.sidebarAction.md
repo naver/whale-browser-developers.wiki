@@ -5,9 +5,7 @@ We distinguish a sidebar extension from ordinary extension by existence of the `
   ...
   "sidebar_action": {
     "default_icon": {                      // required 
-      "16": "images/icon16.png",
-      "48": "images/icon48.png",
-      "128": "images/icon128.png"
+      "16": "images/icon16.png"
     },
     "default_page": "popup.html",          // required
     "default_title": "Sidebar Extension",   // optional; shown in tooltip
