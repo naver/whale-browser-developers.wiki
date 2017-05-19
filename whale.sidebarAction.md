@@ -123,7 +123,7 @@ whale.sidebarAction.getPage(function callback);
   ```javascript
   function (string result) {
   }
-```
+  ```
 
 ###  **setBadgeText**
 ```javascript
