@@ -40,18 +40,20 @@ A sidebar application can be either one of the following types by where the reso
 }
 ```
 - You can use the navigation bar if you need setting the `use_navigation_bar` the true.
+
 ![](https://github.com/naver/whale-developers/raw/master/docs/253a55b2-0fc8-11e7-9b7d-4afddeff04f8.png)
 - Your `index.html` may look like this which redirects your extension to your website;
 ```
 <html>
 <head>
-  <meta http-equiv="refresh" content="0;URL='https://m.naver.com'">
+  <meta http-equiv="refresh" content="0;URL='https://YOURWEBSITE.com'">
 </head>
 <body>
 </body
 </html>
 ```
 - Or else you can also create a javascript file to replace the index page, if you do not want to create history.
+
 index.html
 ```
 <html>
@@ -64,15 +66,24 @@ index.html
 ```
 index.js
 ```
-location.replace('https://m.naver.com');
+location.replace('https://YOURWEBSITE.com');
 ```
-- The advantage of wrapping your mobile web as a sidebar extension, rather than just using your mobile web site as a web panel, is that you can inject all the powerful extension APIs in your mobile service. Some examples are;
+- The advantage of wrapping your mobile web as a sidebar extension, rather than just adding your mobile web as a web panel, is that you can inject all the powerful extension APIs in your mobile service. Some examples are;
   * Add badges to you sidebar icon, when you have updates in your extension using [whale.sidebarAction.setIcon](https://github.com/naver/whale-developers/wiki/whale.sidebarAction)
   * Send text selections form web content to sidebar extensions using [chrome.contextMenus]
 (https://developer.chrome.com/extensions/contextMenus)
+
+![](https://github.com/naver/whale-developers/blob/master/docs/contextmenu.png?raw=true)
   * Open sidebar from `background.js` when you want to alert the user using [whale.sidebarAction.show](https://github.com/naver/whale-developers/wiki/whale.sidebarAction)
   * And so on...
 - Typical example of server side application is the [Sidebar - Music Player](https://store.whale.naver.com/detail/fgjhgmbkbffhjogahkckmbfhnjpaiaed). The player resources are loaded from the web, and some extra UI are injected using [content scripts](https://developer.chrome.com/extensions/content_scripts).
+
 ![](https://github.com/naver/whale-developers/blob/master/docs/NCapture005.PNG?raw=true)
 
-You can also toggle you application client side pages and server side pages
+> You can also toggle you application client side pages and server side pages.
+* When you want to move from local file to web, you can either use one of the following;
+  - `<a href="http://MYWEBSITE.com" target="_self">Link from local page to website</a>`
+  - using javascript `location.href="http://MYWEBSITE.com";`
+  - using `whale.sidebarAction.show({ url:'http://MYWEBSITE.com' })`
+* When you want to come back to local page, the only way is;
+  - using `whale.sidebarAction.show({ url: whale.runtime.getURL('index.html') })`
