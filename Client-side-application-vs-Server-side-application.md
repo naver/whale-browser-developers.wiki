@@ -72,7 +72,6 @@ location.replace('https://YOURWEBSITE.com');
   * Add badges to you sidebar icon, when you have updates in your extension using [whale.sidebarAction.setIcon](https://github.com/naver/whale-developers/wiki/whale.sidebarAction)
   * Send text selections form web content to sidebar extensions using [chrome.contextMenus]
 (https://developer.chrome.com/extensions/contextMenus)
-
 ![](https://github.com/naver/whale-developers/blob/master/docs/contextmenu.png?raw=true)
   * Open sidebar from `background.js` when you want to alert the user using [whale.sidebarAction.show](https://github.com/naver/whale-developers/wiki/whale.sidebarAction)
   * And so on...
