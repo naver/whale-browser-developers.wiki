@@ -84,6 +84,28 @@ location.replace('https://YOURWEBSITE.com');
 * When you want to move from local file to web, you can either use one of the following;
   - `<a href="http://MYWEBSITE.com" target="_self">Link from local page to website</a>`
   - using javascript `location.href="http://MYWEBSITE.com";`
-  - using `whale.sidebarAction.show({ url:'http://MYWEBSITE.com' })`
+  - using extension api `whale.sidebarAction.show({ url:'http://MYWEBSITE.com' })`
 * When you want to come back to local page, the only way is;
-  - using `whale.sidebarAction.show({ url: whale.runtime.getURL('index.html') })`
+  - using extension api `whale.sidebarAction.show({ url: whale.runtime.getURL('index.html') })`
+  - You must keep in mind that [content scripts](https://developer.chrome.com/extensions/content_scripts) do not have access to extension APIs. You can still send messages to [background pages](https://developer.chrome.com/extensions/background_pages) using [message passing](https://developer.chrome.com/extensions/messaging) in order to invoke extension APIs from web contents.
+
+content_script.js
+```
+whale.runtime.sendMessage({
+   'action': 'openLocalPage'
+}, function(response) {
+
+});
+```
+
+background.js
+```
+whale.runtime.onMessage.addListener(function(request, sender, sendResponse) {
+  if (request.action === 'openLocalPage') {
+    whale.sidebarAction.show({ 
+      url: whale.runtime.getURL('index.html') 
+    }
+  }
+});
+
+```
