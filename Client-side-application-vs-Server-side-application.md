@@ -16,7 +16,7 @@ A sidebar application can be either one of the following types by where the reso
   ...
 }
 ```
-- Typical example of client side application is the widget panel in Whale browser sidebar. All of the UI resources are located in the browser package and some widgets fetch data from the server (e.g. exchange rate) and updates the UI.
+- Typical example of client side application is the widget panel in Whale browser sidebar. All of the UI resources are located in the extension package and some widgets fetch data from the server (e.g. exchange rate) and updates the UI.
 - In this case, the local scripts have privilege to use the [extension APIs](https://developer.chrome.com/extensions/manifest).
 
 ![](https://github.com/naver/whale-developers/blob/master/docs/NCapture004.PNG?raw=true)
