@@ -2,7 +2,7 @@
 
 1) Open `whale://extensions` 
 
-2) Select 'Load Unzipped Application (압축 해제 된 앱 로드)'
+2) Select 'install unpacked extension (압축 해제 된 앱 로드)'
 
 ![image.png](https://raw.githubusercontent.com/naver/whale-developers/master/docs/e0d26564-0e2c-11e7-94b1-6d47c4edead0.png)
 
