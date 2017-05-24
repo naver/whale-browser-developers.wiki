@@ -22,13 +22,13 @@
 * When debugging background page
   * Open `whale://inspect`
   * Select 'Extension' > 'Extension development (개발중인 익스텐션)`
-  * Developer panel > 'Source' tab > select background script to debug
+  * Developer tools > 'Source' tab > select background script to debug
 ![image.png](https://raw.githubusercontent.com/naver/whale-developers/master/docs/7fa170fe-0e2d-11e7-9402-538293aacb71.png)
 
 * When debugging content script
   * If you are injecting any js or css using content script,
 ![image.png](https://raw.githubusercontent.com/naver/whale-developers/master/docs/25eb21f8-0e2e-11e7-8c6f-1c71d9cfab07.png)
-  * Open the Developer panel
+  * Open the Developer tools
   * 'Source' tab > 'Ctrl+O' > select script resource to content script debug
 ![image.png](https://raw.githubusercontent.com/naver/whale-developers/master/docs/5dcfef0e-0e2e-11e7-9527-cabe957718d3.png)
   * You can access to the source code injected from the extension
